@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#11120f">
+    <meta name="description" content="Noma è uno studio creativo indipendente. Identità, immagini e idee in movimento.">
+    <title>Noma — Studio creativo indipendente</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ink: "#11120f",
+                        paper: "#f0eee8",
+                        acid: "#d5ff3f"
+                    },
+                    fontFamily: {
+                        sans: ["Manrope", "sans-serif"],
+                        mono: ["DM Mono", "monospace"]
+                    }
+                }
+            }
+        };
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        body { background: #11120f; }
+        ::selection { background: #d5ff3f; color: #11120f; }
+        .grain {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.16'/%3E%3C/svg%3E");
+        }
+        .story-line { stroke-dasharray: 1; stroke-dashoffset: 1; }
+    </style>
+</head>
+<body class="font-sans text-paper antialiased">
+    <!-- Schermata di caricamento -->
+    <div id="loader" class="fixed inset-0 z-[100] flex items-center justify-center bg-ink" aria-label="Caricamento">
+        <div class="text-center">
+            <p class="font-mono text-xs uppercase tracking-[0.3em] text-paper/60">Noma Studio</p>
+            <p class="mt-4 text-5xl font-extrabold tracking-[-0.08em]">N<span class="text-acid">.</span></p>
+        </div>
+    </div>
+
+    <div class="grain pointer-events-none fixed inset-0 z-50 opacity-[0.12] mix-blend-soft-light" aria-hidden="true"></div>
+
+    <!-- Navigazione -->
+    <header class="absolute inset-x-0 top-0 z-20 px-6 py-6 sm:px-10 lg:px-16">
+        <nav class="mx-auto flex max-w-[1600px] items-center justify-between" aria-label="Navigazione principale">
+            <a href="#home" class="group text-xl font-extrabold tracking-[-0.08em]" aria-label="Noma, torna all'inizio">
+                noma<span class="text-acid transition-colors group-hover:text-paper">.</span>
+            </a>
+            <a href="#contatti" class="group flex items-center gap-3 font-mono text-[10px] uppercase tracking-[0.16em] sm:text-xs">
+                <span class="hidden text-paper/60 transition-colors group-hover:text-paper sm:inline">Hai un progetto?</span>
+                <span class="rounded-full border border-paper/30 px-4 py-2 transition-colors group-hover:border-acid group-hover:bg-acid group-hover:text-ink">Parliamone <span aria-hidden="true">↗</span></span>
+            </a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Sezione 1: apertura -->
+        <section id="home" class="relative flex min-h-[760px] min-h-screen items-center overflow-hidden px-6 pb-20 pt-32 sm:px-10 lg:px-16">
+            <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_72%_45%,rgba(213,255,63,0.08),transparent_38%)]" aria-hidden="true"></div>
+            <div class="relative z-10 mx-auto w-full max-w-[1600px]">
+                <div class="mb-10 flex items-center gap-3 font-mono text-[10px] uppercase tracking-[0.2em] text-paper/50 sm:text-xs">
+                    <span class="h-px w-8 bg-acid"></span>
+                    Studio creativo indipendente · Italia
+                </div>
+                <h1 class="hero-title max-w-6xl text-[clamp(4rem,12.5vw,12rem)] font-extrabold uppercase leading-[0.78] tracking-[-0.09em]">
+                    Idee in<br>
+                    <span class="text-acid">movimento.</span>
+                </h1>
+                <div class="mt-12 flex flex-col gap-8 sm:flex-row sm:items-end sm:justify-between">
+                    <p class="hero-copy max-w-sm text-base leading-relaxed text-paper/60 sm:text-lg">
+                        Diamo forma a identità, immagini e storie per chi vuole lasciare il segno.
+                    </p>
+                    <a href="#studio" class="hero-copy group inline-flex w-fit items-center gap-4 font-mono text-[10px] uppercase tracking-[0.18em] sm:text-xs">
+                        Scopri il nostro mondo
+                        <span class="flex h-10 w-10 items-center justify-center rounded-full border border-paper/30 text-lg transition-all group-hover:-rotate-45 group-hover:border-acid group-hover:bg-acid group-hover:text-ink" aria-hidden="true">↓</span>
+                    </a>
+                </div>
+                <div class="absolute -right-2 top-1/2 hidden -translate-y-1/2 font-mono text-[10px] uppercase tracking-[0.25em] text-paper/30 [writing-mode:vertical-rl] lg:block">
+                    Scorri per esplorare · 01 — 03
+                </div>
+            </div>
+            <div class="absolute bottom-0 left-6 right-6 h-px bg-paper/15 sm:left-10 sm:right-10 lg:left-16 lg:right-16" aria-hidden="true"></div>
+        </section>
+
+        <!-- Sezione 2: approccio e due immagini -->
+        <section id="studio" class="relative overflow-hidden px-6 py-28 sm:px-10 sm:py-36 lg:px-16 lg:py-48">
+            <svg class="pointer-events-none absolute inset-0 z-0 h-full w-full" viewBox="0 0 1200 1200" preserveAspectRatio="none" fill="none" aria-hidden="true">
+                <path class="story-line" d="M 1150 -30 C 1050 150 100 90 100 330 C 100 540 1080 330 1080 620 C 1080 850 160 640 160 950 C 160 1100 820 1010 1000 1240" stroke="#d5ff3f" stroke-width="2"/>
+            </svg>
+            <div class="relative z-10 mx-auto max-w-[1600px]">
+                <div class="grid gap-12 lg:grid-cols-12 lg:gap-8">
+                    <div class="lg:col-span-7">
+                        <p class="section-kicker mb-6 font-mono text-[10px] uppercase tracking-[0.2em] text-acid sm:text-xs">01 / Il nostro approccio</p>
+                        <h2 class="section-title max-w-4xl text-5xl font-semibold leading-[0.98] tracking-[-0.07em] sm:text-7xl lg:text-[clamp(4rem,8vw,8rem)]">
+                            Le idee migliori<br>non stanno <span class="text-paper/35">ferme.</span>
+                        </h2>
+                    </div>
+                    <div class="flex items-end lg:col-span-4 lg:col-start-9">
+                        <p class="section-copy max-w-sm pb-2 text-sm leading-7 text-paper/55 sm:text-base">
+                            Uniamo strategia e istinto per creare esperienze visive che parlano chiaro, si fanno ricordare e aprono nuove strade.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="mt-20 grid gap-5 md:grid-cols-12 md:gap-8 lg:mt-28">
+                    <a href="#contatti" class="image-card group relative block overflow-hidden bg-[#272820] md:col-span-7">
+                        <img src="https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?auto=format&fit=crop&w=1400&q=85" alt="Dettaglio di uno spazio creativo luminoso" class="aspect-[1.2/1] w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04] md:aspect-[1.3/1]" loading="lazy">
+                        <span class="absolute inset-0 bg-ink/10 transition-colors duration-500 group-hover:bg-ink/0" aria-hidden="true"></span>
+                        <span class="absolute bottom-5 left-5 flex items-center gap-3 font-mono text-[10px] uppercase tracking-[0.18em] text-white sm:bottom-7 sm:left-7 sm:text-xs">
+                            Spazio alle idee <span class="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" aria-hidden="true">↗</span>
+                        </span>
+                    </a>
+                    <a href="#contatti" class="image-card group relative mt-0 block overflow-hidden bg-[#272820] md:col-span-5 md:mt-28">
+                        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1100&q=85" alt="Tavolo di lavoro condiviso in uno studio" class="aspect-[1.2/1] w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04] md:aspect-[0.92/1]" loading="lazy">
+                        <span class="absolute inset-0 bg-ink/10 transition-colors duration-500 group-hover:bg-ink/0" aria-hidden="true"></span>
+                        <span class="absolute bottom-5 left-5 flex items-center gap-3 font-mono text-[10px] uppercase tracking-[0.18em] text-white sm:bottom-7 sm:left-7 sm:text-xs">
+                            Insieme, meglio <span class="transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" aria-hidden="true">↗</span>
+                        </span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sezione 3: invito a collaborare -->
+        <section id="contatti" class="relative overflow-hidden border-t border-paper/15 px-6 py-28 sm:px-10 sm:py-36 lg:px-16 lg:py-44">
+            <div class="absolute -right-28 top-0 h-96 w-96 rounded-full bg-acid/[0.06] blur-[100px]" aria-hidden="true"></div>
+            <div class="relative z-10 mx-auto max-w-[1600px]">
+                <p class="section-kicker mb-8 font-mono text-[10px] uppercase tracking-[0.2em] text-acid sm:text-xs">02 / Prossimo capitolo</p>
+                <h2 class="section-title max-w-6xl text-6xl font-semibold leading-[0.9] tracking-[-0.08em] sm:text-8xl lg:text-[clamp(5rem,11vw,11rem)]">
+                    Facciamo<br>qualcosa di <span class="text-acid">bello.</span>
+                </h2>
+                <a href="mailto:ciao@noma.studio" class="section-copy group mt-12 inline-flex items-center gap-4 border-b border-paper/30 pb-3 text-lg transition-colors hover:border-acid hover:text-acid sm:text-2xl">
+                    Raccontaci la tua idea
+                    <span class="text-xl transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" aria-hidden="true">↗</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-paper/15 px-6 py-7 sm:px-10 lg:px-16">
+        <div class="mx-auto flex max-w-[1600px] flex-col gap-5 font-mono text-[10px] uppercase tracking-[0.14em] text-paper/45 sm:flex-row sm:items-center sm:justify-between sm:text-xs">
+            <a href="#home" class="w-fit text-lg font-extrabold tracking-[-0.08em] text-paper transition-colors hover:text-acid">noma<span class="text-acid">.</span></a>
+            <p>Indipendenti per natura. Curiosi per scelta.</p>
+            <a href="mailto:ciao@noma.studio" class="w-fit transition-colors hover:text-acid">© Noma Studio 2026</a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap-trial@3.12.5/dist/DrawSVGPlugin.min.js"></script>
+    <script>
+        gsap.registerPlugin(ScrollTrigger, DrawSVGPlugin);
+
+        // Entrata iniziale
+        gsap.from(".hero-title", { y: 50, autoAlpha: 0, duration: 1, ease: "power3.out", delay: 0.15 });
+        gsap.from(".hero-copy", { y: 20, autoAlpha: 0, duration: 0.8, stagger: 0.12, ease: "power2.out", delay: 0.45 });
+
+        // Titoli: si riattivano ad ogni ingresso in viewport
+        gsap.utils.toArray(".section-title").forEach((title) => {
+            gsap.from(title, {
+                y: 55,
+                autoAlpha: 0,
+                duration: 0.9,
+                ease: "power3.out",
+                scrollTrigger: {
+                    trigger: title,
+                    start: "top 85%",
+                    toggleActions: "play none play reverse"
+                }
+            });
+        });
+
+        // Tracciato SVG: lo scroll avanti e indietro disegna e cancella la linea
+        gsap.fromTo(".story-line", { drawSVG: "0%" }, {
+            drawSVG: "100%",
+            ease: "none",
+            scrollTrigger: {
+                trigger: "#studio",
+                start: "top 70%",
+                end: "bottom 35%",
+                scrub: 1
+            }
+        });
+
+        // Schermata di caricamento: attende il load e resta visibile per tre secondi
+        window.addEventListener("load", () => {
+            setTimeout(() => {
+                gsap.to("#loader", {
+                    autoAlpha: 0,
+                    duration: 0.7,
+                    ease: "power2.out",
+                    onComplete: () => document.querySelector("#loader").remove()
+                });
+            }, 3000);
+        });
+    </script>
+</body>
+</html>
